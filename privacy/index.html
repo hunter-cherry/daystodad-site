@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Days to Dad</title>
+  <meta name="description" content="Days to Dad privacy policy: 100% on-device storage, zero data collection, no accounts, and no third-party tracking.">
+  <meta name="theme-color" content="#F5F5F7">
+
+  <link rel="icon" type="image/png" href="../images/app-icon.png">
+  <link rel="apple-touch-icon" href="../images/app-icon.png">
+
+  <style>
+    :root {
+      --bg: #F5F5F7;
+      --surface: #FFFFFF;
+      --surface-subtle: #F9FAFB;
+      --text: #111827;
+      --text-secondary: #4B5563;
+      --text-muted: #6B7280;
+      --border: rgba(17, 24, 39, 0.08);
+      --shadow-sm: 0 1px 2px rgba(17, 24, 39, 0.04), 0 4px 16px rgba(17, 24, 39, 0.04);
+      --accent: #2563EB;
+      --accent-hover: #1D4ED8;
+      --accent-soft: rgba(37, 99, 235, 0.10);
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(245, 245, 247, 0.82);
+      backdrop-filter: saturate(180%) blur(20px);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 60px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 16px;
+      letter-spacing: -0.015em;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+    }
+
+    .brand img {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      display: block;
+      box-shadow: 0 1px 4px rgba(37, 99, 235, 0.2);
+    }
+
+    .back-link {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--accent);
+    }
+
+    .back-link:hover {
+      color: var(--accent-hover);
+      text-decoration: none;
+    }
+
+    /* Main Content */
+    .policy-main {
+      padding: 48px 0 56px;
+    }
+
+    .policy-header {
+      margin-bottom: 28px;
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .policy-header h1 {
+      margin: 0 0 8px;
+      font-size: clamp(30px, 5vw, 40px);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+    }
+
+    .effective-date {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .summary-banner {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 20px 22px;
+      margin-bottom: 24px;
+      border-radius: var(--radius-md);
+      background: var(--accent-soft);
+      border: 1px solid rgba(37, 99, 235, 0.22);
+    }
+
+    .summary-banner svg {
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+      margin-top: 2px;
+      stroke: var(--accent);
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .summary-banner p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    .policy-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .policy-section + .policy-section {
+      margin-top: 28px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+    }
+
+    .policy-section h2 {
+      margin: 0 0 10px;
+      font-size: 19px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+    }
+
+    .policy-section p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--text-secondary);
+    }
+
+    .policy-section p + p {
+      margin-top: 10px;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 40px;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 24px;
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .footer-links a {
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    @media (max-width: 640px) {
+      .policy-main {
+        padding: 32px 0 40px;
+      }
+
+      .policy-card {
+        padding: 24px;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../">
+        <img src="../images/app-icon.png" alt="" width="28" height="28">
+        <span>Days to Dad</span>
+      </a>
+      <a class="back-link" href="../">&larr; Back to daystodad.com</a>
+    </div>
+  </header>
+
+  <main class="policy-main">
+    <div class="container">
+      <div class="policy-header">
+        <p class="eyebrow">Days to Dad</p>
+        <h1>Privacy Policy</h1>
+        <p class="effective-date">Effective Date: December 2026</p>
+      </div>
+
+      <div class="summary-banner">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          <path d="m9 12 2 2 4-4"/>
+        </svg>
+        <p><strong>The short version:</strong> Days to Dad does not collect, store, transmit, or share any personal data. Everything stays strictly on your iPhone or iPad.</p>
+      </div>
+
+      <article class="policy-card">
+        <section class="policy-section">
+          <h2>1. No Data Collection</h2>
+          <p>Days to Dad does not collect, store on external servers, transmit, sell, or share any personal or health information. We have no servers, no cloud database, and no visibility into how you use the app.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>2. 100% On-Device Storage</h2>
+          <p>All information you enter into Days to Dad—such as your estimated due date, theme and icon selection, comparison mode, checklist progress, optional 2 AM Quick Call phone numbers, and notification preferences—is stored exclusively on your device using Apple’s local storage (<code>UserDefaults</code> / App Group container shared only between the app and its widgets).</p>
+          <p>You can permanently erase all saved information at any time inside the app via <strong>Settings → Reset App &amp; Return to Setup</strong>, or by deleting the app from your device.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>3. No Analytics, Ads, Tracking, or Accounts</h2>
+          <p>Days to Dad contains no third-party analytics SDKs, no advertising networks, no behavioral tracking, and no crash-reporting trackers. No account, email address, or login is ever required to use the app.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>4. Local Notifications</h2>
+          <p>If you choose to enable Weekly Check-In Alerts, notifications are scheduled entirely on your device using Apple’s local notification system—never through external push servers. You can modify or disable notifications at any time in the app’s Settings or in iOS Settings.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>5. Contact</h2>
+          <p>If you have any questions about this Privacy Policy or Days to Dad, please email <a href="mailto:support@daystodad.com">support@daystodad.com</a>.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Hunter Cherry. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="../">daystodad.com</a>
+        <a href="../#support">Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
